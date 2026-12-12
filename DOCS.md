@@ -519,6 +519,8 @@ Pass `--check` to verify the JSON matches a spreadsheet without writing. The see
 
 **2026-11-26 refresh.** The delta `list-of-representatives-2026-11-5.xlsx` adds home-appliance representative `HA270705` (هادی یوسفی منش) in Gorgan (Golestan). The merged workbook is `list-of-representatives-2026-11-6.xlsx`. The list grows to 1,527 entries (append-only, no ids changed). Copy the generated JSON to Zarrinac and seed the shared database once after both apps deploy.
 
+**2026-12-12 refresh.** The delta `list-of-representatives-2026-12-1.xlsx` adds residential-AC representative `H1310149` (محمد اسماعیل پور یوسفی تسیه) in Rasht (Gilan) and updates 20 existing entries: new addresses for all 20, plus phone changes for `H7710108`, `HA7710106`, `H1310703`, `HA1310137` and `H3510205`. The merged workbook is `list-of-representatives-2026-12-2.xlsx`. The list grows to 1,528 entries (no ids changed). Copy the generated JSON to Zarrinac and seed the shared database once after both apps deploy.
+
 **Province labels are canonical in `lib/iranLocations.json`, and the converter enforces it.** The workbook is retyped by hand, so a province can arrive spelled differently from the rest of the sheet. `provinceId` is only a slug of the label and `cityId` is `<provinceId>-<city>`, so a one-character difference splits a province into two blocks in the finder's dropdown and moves every city id under it. Since **2026-09-12** a non-canonical province aborts the conversion instead of quietly minting a new slug:
 
 ```
